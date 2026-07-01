@@ -1,0 +1,504 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ff8ac7, #ffb6e1, #ffd6ec);
+    overflow-x: hidden;
+    color: white;
+}
+
+/* ===========================
+   LOADING
+=========================== */
+#loading {
+    position: fixed;
+    inset: 0;
+    background: #ff5ea8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: 1s;
+}
+
+#loading h1 {
+    font-size: 55px;
+    font-family: 'Great Vibes', cursive;
+}
+
+#loading p {
+    margin-top: 15px;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: .3;
+    }
+}
+
+/* ===========================
+   SECTION
+=========================== */
+
+section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px;
+    position: relative;
+}
+
+/* ===========================
+WELCOME
+=========================== */
+
+#welcome h1 {
+
+    font-size: 60px;
+
+    text-align: center;
+
+    font-family: 'Great Vibes', cursive;
+
+    text-shadow: 0 0 20px white;
+
+    animation: zoom 3s infinite alternate;
+
+}
+
+#welcome p {
+
+    font-size: 25px;
+
+    margin-top: 20px;
+
+}
+
+@keyframes zoom {
+
+    from {
+
+        transform: scale(1);
+
+    }
+
+    to {
+
+        transform: scale(1.05);
+
+    }
+
+}
+
+button {
+
+    margin-top: 40px;
+
+    padding: 18px 45px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background: white;
+
+    color: #ff2f86;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .2);
+
+}
+
+button:hover {
+
+    transform: scale(1.08);
+
+}
+
+/* ===========================
+AMPL0P
+=========================== */
+
+#envelopeSection {
+
+    display: none;
+
+}
+
+.envelope {
+
+    width: 340px;
+
+    height: 240px;
+
+    position: relative;
+
+    perspective: 1200px;
+
+    cursor: pointer;
+
+}
+
+.front {
+
+    position: absolute;
+
+    width: 100%;
+
+    height: 100%;
+
+    background: #ff5ba8;
+
+    clip-path: polygon(0 0, 100% 0, 50% 55%);
+
+    z-index: 5;
+
+    transition: 1s;
+
+}
+
+.letter {
+
+    position: absolute;
+
+    width: 92%;
+
+    height: 90%;
+
+    left: 4%;
+
+    top: 5%;
+
+    background: white;
+
+    border-radius: 12px;
+
+    padding: 25px;
+
+    color: #444;
+
+    overflow: auto;
+
+    transform: translateY(70px);
+
+    transition: 1s;
+
+}
+
+.envelope.open .front {
+
+    transform: rotateX(180deg);
+
+}
+
+.envelope.open .letter {
+
+    transform: translateY(-90px);
+
+}
+
+.letter h2 {
+
+    color: #ff2f86;
+
+    margin-bottom: 20px;
+
+    text-align: center;
+
+}
+
+/* ===========================
+GALERI
+=========================== */
+
+#gallery {
+
+    display: none;
+
+}
+
+.slider {
+
+    display: flex;
+
+    gap: 30px;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+}
+
+.card {
+
+    width: 320px;
+
+    height: 420px;
+
+    background: rgba(255, 255, 255, .25);
+
+    backdrop-filter: blur(15px);
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    transition: .5s;
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .25);
+
+}
+
+.card:hover {
+
+    transform: translateY(-15px) scale(1.05);
+
+}
+
+.card img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+/* ===========================
+COUNTDOWN
+=========================== */
+
+#loveTime {
+
+    display: none;
+
+    text-align: center;
+
+}
+
+#relationship {
+
+    font-size: 40px;
+
+    margin: 25px;
+
+}
+
+.countdown {
+
+    display: flex;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+}
+
+.countdown div {
+
+    width: 130px;
+
+    height: 130px;
+
+    background: rgba(255, 255, 255, .25);
+
+    backdrop-filter: blur(15px);
+
+    border-radius: 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .2);
+
+}
+
+.countdown span {
+
+    font-size: 42px;
+
+    font-weight: bold;
+
+}
+
+.countdown p {
+
+    margin-top: 10px;
+
+}
+
+/* ===========================
+ENDING
+=========================== */
+
+#ending {
+
+    display: none;
+
+    text-align: center;
+
+}
+
+#ending h1 {
+
+    font-size: 70px;
+
+    font-family: 'Great Vibes', cursive;
+
+    text-shadow: 0 0 30px white;
+
+}
+
+#ending h2 {
+
+    margin-top: 25px;
+
+    font-size: 42px;
+
+}
+
+#ending p {
+
+    margin-top: 20px;
+
+    font-size: 24px;
+
+}
+
+/* ===========================
+MUSIC BUTTON
+=========================== */
+
+#musicBtn {
+
+    position: fixed;
+
+    right: 25px;
+
+    bottom: 25px;
+
+    width: 65px;
+
+    height: 65px;
+
+    border-radius: 50%;
+
+    font-size: 28px;
+
+    z-index: 999;
+
+}
+
+/* ===========================
+FIREWORK CANVAS
+=========================== */
+
+#fireworks {
+
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+}
+
+/* ===========================
+HATI BERTERBANGAN
+=========================== */
+
+.hearts::before {
+
+    content: "❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️";
+
+    position: fixed;
+
+    left: 0;
+
+    top: -60px;
+
+    width: 100%;
+
+    font-size: 30px;
+
+    animation: heartFall 15s linear infinite;
+
+    opacity: .5;
+
+}
+
+@keyframes heartFall {
+
+    to {
+
+        transform: translateY(120vh);
+
+    }
+
+}
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:768px) {
+
+    #welcome h1 {
+
+        font-size: 42px;
+
+    }
+
+    .card {
+
+        width: 90%;
+
+        height: 350px;
+
+    }
+
+    .countdown div {
+
+        width: 90px;
+
+        height: 90px;
+
+    }
+
+    .countdown span {
+
+        font-size: 28px;
+
+    }
+
+    #ending h1 {
+
+        font-size: 48px;
+
+    }
+
+}
